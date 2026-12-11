@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blogs — NyuroLab</title>
+  <meta name="description" content="Explore NyuroLab’s hardware prototype, research, and engineering notes.">
+  <link rel="icon" href="asset-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body class="subpage">
+  <div class="shell page-return"><a href="index.html">Back to NyuroLab</a></div>
+  <main>
+    <section class="band blogs" id="blogs" aria-labelledby="blogs-title">
+    <div class="shell">
+      <header class="section-heading"><h1 id="blogs-title">Blogs</h1></header>
+      <div class="posts">
+        <details>
+          <summary>What a multi-chip bench prototype can tell us</summary>
+          <div class="post-body">
+            <p>A board with multiple chips lets us study questions that a single die cannot answer on its own. Can we divide work across chips without losing time to data movement? How much does communication cost as the workload grows?</p>
+            <p>For a useful bench measurement, start with the same workload on one chip and then spread it across more chips. Report end-to-end latency alongside compute time so the communication cost stays visible.</p>
+          </div>
+        </details>
+        <details>
+          <summary>How to report an on-robot inference demo</summary>
+          <div class="post-body">
+            <p>A robot demo is easier to interpret when the compute path is visible. We would report which model stages ran on the processor, which ran on a host, and whether the run needed a network connection.</p>
+            <p>Measure the time from sensor input to action alongside model inference latency. That makes it possible to tell whether a faster model actually shortens the robot’s response time.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="site-footer">
+    <nav class="shell subpage-links" aria-label="More from NyuroLab">
+      <a href="prototype.html">Prototype</a>
+      <a href="research.html">Research</a>
+      <a href="members.html">Members</a>
+    </nav>
+  </footer>
+</body>
+</html>
