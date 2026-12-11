@@ -57,12 +57,12 @@ a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outlin
 }
 .landing-copy svg { display: block; flex: 0 0 auto; width: .77em; height: .77em; }
 .landing-copy p {
-  margin: .8rem auto 0;
-  color: var(--white);
-  max-width: 34ch;
+  margin: clamp(1.4rem, 3vw, 2.5rem) auto 0;
+  color: var(--accent);
+  max-width: 43ch;
   font-size: clamp(1rem, 2.6vw, 2.15rem);
-  line-height: 1.2;
-  letter-spacing: -.025em;
+  line-height: 1.35;
+  letter-spacing: 0;
   text-wrap: balance;
 }
 .landing-links, .subpage-links { display: flex; justify-content: center; flex-wrap: wrap; gap: .25rem clamp(1rem, 4vw, 2.8rem); }
